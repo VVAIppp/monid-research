@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monid 研究报告"
+  short_description: "复用 Monid 结果，核对证据、原作与费用，生成可离线查阅的交互报告"
+  default_prompt: "使用 $monid-research 复核已有 Monid 结果，给出一个有证据的判断和验证方法，生成本地报告并列明费用与未核实项。"

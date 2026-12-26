@@ -1,0 +1,8 @@
+{
+  "title":"周末露营选题",
+  "stamp":"2026-01-07T17:00:00+08:00",
+  "scope":"本地示例 · 单一检索 · 不限发布日期",
+  "posts":[{"platform":"抖音","id":"7000000000000000001","title":"雨天怎么收帐篷","published_at":"2026-01-06T13:00:00+08:00","excerpt":"演示雨天收纳步骤。","likes":42,"saves":8,"comments_count":null,"shares":0}],
+  "analysis":{"judgment":"先试雨天收纳教程。","refs":[["抖音","7000000000000000001"]],"reason":"样本提出明确的操作问题，也可能只在雨季有效。","action":"同账号对照晴天版与雨天版，一周后比较每千次播放收藏。","limit":"仅一条，不推断整体市场。"},
+  "ledger":{"budget_usd":"0.05","reserved_usd":"0.02","reported_usd":"0.01","pending":0,"calls":[{"name":"露营","status":"成功","items":1,"usd":"0.01"}]}
+}
